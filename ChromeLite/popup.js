@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Pro Button Logic
   if (btnPro) {
     btnPro.addEventListener('click', () => {
-      chrome.tabs.create({ url: 'https://example.com/desktop-pro' });
+      chrome.tabs.create({ url: 'https://malikribeiro.github.io/mouseMacro/' });
     });
   }
 });
