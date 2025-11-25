@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouse Macro Free</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Mouse Macro <span class="badge-free">Free</span></h1>
+    <div id="status-text" class="status-text">Ready</div>
+  </header>
+
+  <!-- Ad Space -->
+  <div class="ad-box">
+    📢 Ad Space (AdSense)
+  </div>
+
+  <!-- Record / Stop Row -->
+  <div class="row-grid">
+    <button id="btn-record" class="btn btn-record">Record (Alt+Shift+R)</button>
+    <button id="btn-stop" class="btn btn-stop" disabled>Stop (Alt+Shift+S)</button>
+  </div>
+
+  <!-- Play Button -->
+  <button id="btn-play" class="btn btn-play" style="margin-bottom: 12px;">Play Macro (Alt+Shift+L)</button>
+
+  <!-- Settings Divider -->
+  <div class="settings-divider">Macro Controls</div>
+
+  <!-- Loops / Speed Row -->
+  <div class="row-grid">
+    <div class="input-group">
+      <label for="loop-input">Loops</label>
+      <input type="number" id="loop-input" placeholder="1" min="1" value="1">
+    </div>
+    <div class="input-group">
+      <label for="speed-select">Speed</label>
+      <select id="speed-select">
+        <option value="0.5">0.5x</option>
+        <option value="1" selected>1x</option>
+        <option value="2">2x</option>
+        <option value="4">4x</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Export / Import Row -->
+  <div class="row-grid">
+    <button id="btn-export" class="btn">Export</button>
+    <button id="btn-import" class="btn">Import</button>
+    <input type="file" id="file-input" accept=".json" style="display: none;">
+  </div>
+
+  <!-- Pro Button -->
+  <button id="btn-pro" class="btn btn-pro">🚀 Get Desktop Pro Version</button>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+{
+    "manifest_version": 3,
+    "name": "Mouse Macro Free",
+    "version": "1.6",
+    "description": "Free Tier Mouse Macro - Simple Web Automation",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "commands": {
+        "toggle-record": {
+            "suggested_key": {
+                "default": "Alt+Shift+R",
+                "mac": "Alt+Shift+R"
+            },
+            "description": "Start/Stop Recording"
+        },
+        "stop-all": {
+            "suggested_key": {
+                "default": "Alt+Shift+S",
+                "mac": "Alt+Shift+S"
+            },
+            "description": "Stop All Actions"
+        },
+        "play-macro": {
+            "suggested_key": {
+                "default": "Alt+Shift+L",
+                "mac": "Alt+Shift+L"
+            },
+            "description": "Play Macro (Loop)"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content_script.js"
+            ],
+            "all_frames": true
+        }
+    ]
+}
